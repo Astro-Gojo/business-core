@@ -1,6 +1,6 @@
-Day 1 : created a new repo "Business-core"
+Day 1 jan 8 2026: created a new repo "Business-core"
 
-Day 2 Execution log :
+Day 2 Execution log | Jan 25 2026:
 
 # 4️⃣ Business-Core Pillar
 
@@ -24,4 +24,5 @@ Day 2 Execution log :
 
 **Ignore:**  
 - Deep finance, marketing tactics, org strategy not tied to product validation  
+
 
