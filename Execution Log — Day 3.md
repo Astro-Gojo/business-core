@@ -1,6 +1,6 @@
 # Business-Core – Day 3 Log
 
-Date: [insert today's date, e.g., 2025-10-XX or whatever you use]
+Date: Jan 25 2026
 Focus: Low-intensity, once/twice weekly, systems-first filter
 
 ## Task 1 – Business is a filter, not a task
@@ -64,6 +64,7 @@ MVP Thinking (embedded/hardware-AI version)
 - Pricing: capture % of user ROI
 - MVP: minimal testable system for core job → fast validation, no polish
 - Unit economics (light touch): per-unit cost vs value created
+
 
 
 Status: Logged. No perfection. Just progress.
