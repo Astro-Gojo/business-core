@@ -45,15 +45,15 @@ Only two growth levers:
 
 4️⃣ Four Business Levers
 
-You identified and reinforced:
+identified and reinforced:
 
 1. Increase price
 
-2\. Increase quantity
+2. Increase quantity
 
-3\. Reduce cost
+3. Reduce cost
 
-4\. Increase retention (LTV)
+4. Increase retention (LTV)
 
 All business strategy fits into these.
 
@@ -89,6 +89,7 @@ Cognitive Observations
 * Strong first-principles thinking
 * Good structural abstraction ability
 * Minor tendency to stop one layer early — corrected when pushed
+
 
 
 
